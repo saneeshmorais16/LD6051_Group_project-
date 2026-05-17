@@ -1,0 +1,19 @@
+Best model: Random Forest
+
+Best parameters:
+{
+  "model__max_depth": null,
+  "model__min_samples_leaf": 2,
+  "model__n_estimators": 250
+}
+
+Classification report:
+              precision    recall  f1-score   support
+
+     Dropout     0.8214    0.7289    0.7724       284
+    Enrolled     0.4706    0.5031    0.4863       159
+    Graduate     0.8272    0.8665    0.8464       442
+
+    accuracy                         0.7571       885
+   macro avg     0.7064    0.6995    0.7017       885
+weighted avg     0.7613    0.7571    0.7580       885

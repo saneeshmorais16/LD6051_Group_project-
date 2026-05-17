@@ -1,0 +1,20 @@
+FINAL MODEL RECOMMENDATION
+==========================
+
+Best model with full feature set: Random Forest
+  Accuracy: 0.7571
+  F1: 0.7580
+  AUC: 0.9062
+
+Best model with reduced feature set: Random Forest
+  Accuracy: 0.7751
+  F1: 0.7746
+  AUC: 0.9062
+
+How to use this in the report:
+- The full feature set shows the strongest overall predictive performance.
+- The reduced feature set shows how much the system depends on progression-related academic indicators.
+- Both experiments should be discussed as part of critical evaluation.
+
+Professional note:
+This model should support human review and student intervention, not automatic decision-making.

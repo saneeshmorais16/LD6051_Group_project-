@@ -1,0 +1,21 @@
+Feature,Importance
+num__approval_ratio_2nd_sem,0.080391426127792
+num__evaluation_efficiency_2nd,0.07608506711298683
+num__approval_ratio_1st_sem,0.06090443561577819
+num__evaluation_efficiency_1st,0.05158312217985328
+num__mean_semester_grade,0.049947040300595734
+num__Curricular units 2nd sem (evaluations),0.032137605526597085
+num__Curricular units 1st sem (evaluations),0.02549404752746804
+num__Age at enrollment,0.02535378539360446
+num__grade_progression_delta,0.02387205651326539
+num__Admission grade,0.02220825777929064
+cat__Tuition fees up to date_1,0.021703672197032883
+num__Previous qualification (grade),0.021442564329428954
+num__approved_progression_delta,0.021268012824089723
+num__financial_risk_score,0.01973685049907697
+cat__Tuition fees up to date_0,0.017869623486011992
+num__GDP,0.017135520919194895
+num__Unemployment rate,0.01649319483996405
+num__Inflation rate,0.016024053283253254
+num__Curricular units 2nd sem (enrolled),0.016001342650728344
+num__Curricular units 1st sem (enrolled),0.014260126026408785

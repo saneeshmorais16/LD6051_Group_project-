@@ -1,0 +1,24 @@
+Best model summary - reduced feature set
+=========================================
+Best model: Random Forest
+CV weighted F1: 0.7744
+Test accuracy: 0.7751
+Test precision: 0.7760
+Test recall: 0.7751
+Test F1: 0.7746
+Test AUC: 0.9062
+Average prediction confidence: 0.7059
+
+Predicted class distribution:
+{
+  "Graduate": 466,
+  "Dropout": 257,
+  "Enrolled": 162
+}
+
+Best parameters:
+{
+  "model__max_depth": null,
+  "model__min_samples_leaf": 1,
+  "model__n_estimators": 250
+}

@@ -1,0 +1,6 @@
+Model,Why included,Strength,Weakness
+Logistic Regression,Interpretable baseline,Simple and explainable,May miss non-linear patterns
+Decision Tree,Readable rule-based model,Easy to interpret,Can overfit
+Random Forest,Strong tabular-data benchmark,Handles non-linearity well,Less transparent than a single tree
+SVM,Margin-based classifier,Can perform well on complex boundaries,Less interpretable
+Neural Network,Flexible non-linear learner,Can capture complex interactions,Harder to explain

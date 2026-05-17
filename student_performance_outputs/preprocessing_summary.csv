@@ -1,0 +1,10 @@
+Item,Value
+Total rows,4424
+Total columns,38
+Missing values,0
+Categorical coded columns,18
+Numeric columns,18
+Target classes,3
+Uses SMOTE,Yes
+Uses scaling,Yes
+Uses one-hot encoding,Yes

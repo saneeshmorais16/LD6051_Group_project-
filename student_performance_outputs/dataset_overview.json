@@ -1,0 +1,15 @@
+{
+  "rows": 4424,
+  "columns": 38,
+  "missing_values_total": 0,
+  "target_distribution": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "performance_proxy_distribution": {
+    "High": 2209,
+    "Low": 1421,
+    "Medium": 794
+  }
+}

@@ -1,0 +1,9 @@
+Feature,Meaning
+approved_progression_delta,Change in approved units from 1st to 2nd semester
+grade_progression_delta,Change in grade from 1st to 2nd semester
+mean_semester_grade,Average of 1st and 2nd semester grades
+approval_ratio_1st_sem,Approved units relative to enrolled units in 1st semester
+approval_ratio_2nd_sem,Approved units relative to enrolled units in 2nd semester
+evaluation_efficiency_1st,Approved units relative to evaluations in 1st semester
+evaluation_efficiency_2nd,Approved units relative to evaluations in 2nd semester
+financial_risk_score,"Simple pressure score using debtor, fees, scholarship"

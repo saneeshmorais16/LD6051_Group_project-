@@ -1,0 +1,6 @@
+Model,Best_Params
+Logistic Regression,"{""model__C"": 0.5, ""model__solver"": ""lbfgs""}"
+Decision Tree,"{""model__max_depth"": 5, ""model__min_samples_leaf"": 1, ""model__min_samples_split"": 2}"
+Random Forest,"{""model__max_depth"": null, ""model__min_samples_leaf"": 2, ""model__n_estimators"": 250}"
+SVM,"{""model__C"": 3, ""model__kernel"": ""rbf""}"
+Neural Network,"{""model__alpha"": 0.0001, ""model__hidden_layer_sizes"": [128]}"
